@@ -1,0 +1,28 @@
+{
+  "posting_key": "greenhouse:example:1234",
+  "workflow": "greenhouse-job-board",
+  "origin": "fixture",
+  "fields": [
+    {
+      "id": "name",
+      "label": "Full name",
+      "kind": "text",
+      "required": true,
+      "key": "name"
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "kind": "text",
+      "required": true,
+      "key": "email"
+    },
+    {
+      "id": "resume",
+      "label": "Resume",
+      "kind": "file",
+      "required": true,
+      "key": "resume"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "posting_key": "lever:example:00000000-0000-4000-8000-000000000001",
+  "workflow": "lever-job-board",
+  "origin": "fixture",
+  "fields": [
+    {
+      "id": "q-remote",
+      "label": "Are you applying remotely?",
+      "kind": "choice",
+      "required": true,
+      "choices": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "id": "q-timezone",
+      "label": "What is your time zone?",
+      "kind": "text",
+      "required": true,
+      "visible_if": {
+        "field": "q-remote",
+        "value": "Yes"
+      }
+    }
+  ]
+}

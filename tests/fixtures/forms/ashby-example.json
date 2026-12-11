@@ -1,0 +1,19 @@
+{
+  "posting_key": "ashby:example:00000000-0000-4000-8000-000000000002",
+  "workflow": "ashby-job-board",
+  "origin": "fixture",
+  "fields": [
+    {
+      "id": "consent",
+      "label": "Data processing consent",
+      "kind": "consent",
+      "required": true
+    },
+    {
+      "id": "survey",
+      "label": "Optional survey",
+      "kind": "unsupported",
+      "required": false
+    }
+  ]
+}
