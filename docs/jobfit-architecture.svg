@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1020" width="1440" height="1020" role="img" aria-labelledby="jobfit-title jobfit-desc">
+<title id="jobfit-title">JobFit system architecture</title>
+<desc id="jobfit-desc">Public job boards and optional external producers feed the local JobFit monitor. Windows Task Scheduler or the manual CLI runs import and scoring. The desktop dashboard reads local SQLite and report files, opens job listings for manual application, and tracks statuses. Local resume drafting and notifications are optional.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101c33"/><stop offset=".54" stop-color="#0a1221"/><stop offset="1" stop-color="#111c30"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#244a76" stop-opacity=".8"/><stop offset="1" stop-color="#244a76" stop-opacity="0"/></radialGradient>
+<linearGradient id="local" x2="1" y2="1"><stop stop-color="#132038"/><stop offset="1" stop-color="#0f1829"/></linearGradient>
+<linearGradient id="engine" x2="1" y2="1"><stop stop-color="#213c5e"/><stop offset="1" stop-color="#192842"/></linearGradient>
+<linearGradient id="divider"><stop stop-color="#60dbf5"/><stop offset=".56" stop-color="#72edc5"/><stop offset="1" stop-color="#b7a1ff" stop-opacity=".16"/></linearGradient>
+<pattern id="mesh" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#86aafb" stroke-opacity=".065"/></pattern>
+</defs>
+<rect x="0" y="0" width="1440" height="1020" rx="0" fill="url(#bg)" stroke="none" stroke-width="1"/>
+<ellipse cx="1090" cy="152" rx="480" ry="420" fill="url(#glow)"/>
+<rect x="0" y="0" width="1440" height="1020" rx="0" fill="url(#mesh)" stroke="none" stroke-width="1"/>
+<text x="62" y="54" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="13" font-weight="750" fill="#65d8f4" text-anchor="start" letter-spacing="1.45">JOBFIT  /  SYSTEM ARCHITECTURE</text>
+<text x="58" y="115" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="46" font-weight="750" fill="#eff6ff" text-anchor="start" letter-spacing="0">From job discovery to application tracking</text>
+<text x="62" y="152" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#aabbd2" text-anchor="start" letter-spacing="0">Local Windows desktop app</text>
+<rect x="60" y="176" width="1320" height="2" rx="1" fill="url(#divider)" stroke="none" stroke-width="1"/>
+<rect x="390" y="224" width="990" height="692" rx="26" fill="url(#local)" stroke="#3b5a79" stroke-width="1.5"/>
+<text x="60" y="258" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="13" font-weight="750" fill="#b7a1ff" text-anchor="start" letter-spacing="1.45">JOB SOURCES</text>
+<text x="418" y="258" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="13" font-weight="750" fill="#65d8f4" text-anchor="start" letter-spacing="1.45">WINDOWS PC</text>
+<text x="946" y="258" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="13" font-weight="750" fill="#65d8f4" text-anchor="start" letter-spacing="1.45">REVIEW AND APPLY</text>
+<path d="M 341 355 H 367 V 404 H 762 V 436" fill="none" stroke="#b7a1ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="762,436 757,427 767,427" fill="#b7a1ff"/>
+<path d="M 341 522 H 420" fill="none" stroke="#b7a1ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<polygon points="420,522 411,517 411,527" fill="#b7a1ff"/>
+<polygon points="341,522 350,517 350,527" fill="#b7a1ff"/>
+<path d="M 706 501 H 739" fill="none" stroke="#65d8f4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="739,501 730,496 730,506" fill="#65d8f4"/>
+<path d="M 915 500 H 947" fill="none" stroke="#72edc5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="947,500 938,495 938,505" fill="#72edc5"/>
+<polygon points="915,500 924,495 924,505" fill="#72edc5"/>
+<path d="M 1122 346 H 1160" fill="none" stroke="#f4bd79" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1160,346 1151,341 1151,351" fill="#f4bd79"/>
+<path d="M 1027 419 V 436" fill="none" stroke="#72edc5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1027,436 1022,427 1032,427" fill="#72edc5"/>
+<polygon points="1027,419 1022,428 1032,428" fill="#72edc5"/>
+<path d="M 692 657 V 620 H 758 V 570" fill="none" stroke="#72edc5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<polygon points="758,570 753,579 763,579" fill="#72edc5"/>
+<path d="M 820 570 V 657" fill="none" stroke="#72edc5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="820,657 815,648 825,648" fill="#72edc5"/>
+<path d="M 915 738 H 947" fill="none" stroke="#65d8f4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="947,738 938,733 938,743" fill="#65d8f4"/>
+<rect x="60" y="291" width="281" height="133" rx="17" fill="#221f3e" stroke="#514875" stroke-width="1.2"/>
+<rect x="76" y="307" width="38" height="38" rx="10" fill="#223553" stroke="none" stroke-width="1"/>
+<g transform="translate(83 314)" fill="none" stroke="#b7a1ff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M4 12h16M12 4c-5 5-5 11 0 16m0-16c5 5 5 11 0 16"/></g>
+<text x="126" y="333" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#eff6ff" text-anchor="start" letter-spacing="0">Public job boards</text>
+<text x="78" y="367" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#aabbd2" text-anchor="start" letter-spacing="0">Greenhouse, Lever, Ashby</text>
+<text x="78" y="391" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#aabbd2" text-anchor="start" letter-spacing="0">We Work Remotely, Remote OK</text>
+<rect x="60" y="462" width="281" height="159" rx="17" fill="#221f3e" stroke="#514875" stroke-width="1.2"/>
+<rect x="76" y="478" width="38" height="38" rx="10" fill="#223553" stroke="none" stroke-width="1"/>
+<g transform="translate(83 485)" fill="none" stroke="#b7a1ff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h15m-4-4 4 4-4 4m5 4H5m4-4-4 4 4 4"/></g>
+<text x="126" y="504" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#eff6ff" text-anchor="start" letter-spacing="0">Optional feed producer</text>
+<text x="78" y="538" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#aabbd2" text-anchor="start" letter-spacing="0">Muse, another tool, or a person</text>
+<text x="78" y="562" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#aabbd2" text-anchor="start" letter-spacing="0">Prepared job feed</text>
+<text x="78" y="586" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#aabbd2" text-anchor="start" letter-spacing="0">SFTP for remote transfers</text>
+<rect x="420" y="281" width="286" height="100" rx="17" fill="#19263d" stroke="#304762" stroke-width="1.2"/>
+<rect x="436" y="297" width="38" height="38" rx="10" fill="#223553" stroke="none" stroke-width="1"/>
+<g transform="translate(443 304)" fill="none" stroke="#65d8f4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l4 2"/></g>
+<text x="486" y="323" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="21" font-weight="700" fill="#eff6ff" text-anchor="start" letter-spacing="0">Run discovery</text>
+<text x="438" y="357" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#aabbd2" text-anchor="start" letter-spacing="0">Task Scheduler or manual CLI</text>
+<path d="M 706 329 H 791 V 436" fill="none" stroke="#65d8f4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="791,436 786,427 796,427" fill="#65d8f4"/>
+<rect x="947" y="281" width="175" height="138" rx="17" fill="#19263d" stroke="#304762" stroke-width="1.2"/>
+<rect x="963" y="297" width="38" height="38" rx="10" fill="#223553" stroke="none" stroke-width="1"/>
+<g transform="translate(970 304)" fill="none" stroke="#72edc5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4M7 8h10m-10 5h6"/></g>
+<text x="1013" y="323" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#eff6ff" text-anchor="start" letter-spacing="0">Dashboard</text>
+<text x="965" y="357" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#aabbd2" text-anchor="start" letter-spacing="0">Review and filter</text>
+<text x="965" y="381" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#aabbd2" text-anchor="start" letter-spacing="0">Mark application</text>
+<text x="965" y="405" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#aabbd2" text-anchor="start" letter-spacing="0">status in JobFit</text>
+<rect x="1160" y="281" width="193" height="138" rx="17" fill="#332a37" stroke="#6c544c" stroke-width="1.2"/>
+<rect x="1176" y="297" width="38" height="38" rx="10" fill="#223553" stroke="none" stroke-width="1"/>
+<g transform="translate(1183 304)" fill="none" stroke="#f4bd79" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13 4h7v7m0-7-9 9m7 0v7H4V6h7"/></g>
+<text x="1226" y="323" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#eff6ff" text-anchor="start" letter-spacing="0">Web browser</text>
+<text x="1178" y="357" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#aabbd2" text-anchor="start" letter-spacing="0">Employer or ATS site</text>
+<text x="1178" y="381" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#aabbd2" text-anchor="start" letter-spacing="0">Submit manually</text>
+<rect x="420" y="436" width="286" height="134" rx="17" fill="#19263d" stroke="#304762" stroke-width="1.2"/>
+<rect x="436" y="452" width="38" height="38" rx="10" fill="#223553" stroke="none" stroke-width="1"/>
+<g transform="translate(443 459)" fill="none" stroke="#b7a1ff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h15m-4-4 4 4-4 4m5 4H5m4-4-4 4 4 4"/></g>
+<text x="486" y="478" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="21" font-weight="700" fill="#eff6ff" text-anchor="start" letter-spacing="0">Shared imports</text>
+<text x="438" y="512" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="15" font-weight="600" fill="#72edc5" text-anchor="start" letter-spacing="0">search-profile.json</text>
+<text x="438" y="536" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="15" font-weight="600" fill="#72edc5" text-anchor="start" letter-spacing="0">job-feed.json or .csv</text>
+<text x="438" y="560" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#aabbd2" text-anchor="start" letter-spacing="0">Dashboard saves preferences</text>
+<rect x="739" y="436" width="176" height="134" rx="17" fill="url(#engine)" stroke="#5681a7" stroke-width="1.2"/>
+<rect x="755" y="452" width="38" height="38" rx="10" fill="#223553" stroke="none" stroke-width="1"/>
+<g transform="translate(762 459)" fill="none" stroke="#65d8f4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2 3 4 .5.5 4L21 12l-2.5 2.5-.5 4-4 .5-2 2-2-2-4-.5-.5-4L3 12l2.5-1.5.5-4 4-.5Z"/><circle cx="12" cy="12" r="2.5"/></g>
+<text x="805" y="478" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#eff6ff" text-anchor="start" letter-spacing="0">Job monitor</text>
+<text x="757" y="512" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#aabbd2" text-anchor="start" letter-spacing="0">Import or fetch</text>
+<text x="757" y="536" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#aabbd2" text-anchor="start" letter-spacing="0">Dedupe, score</text>
+<text x="757" y="560" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#aabbd2" text-anchor="start" letter-spacing="0">Use search profile</text>
+<rect x="947" y="436" width="406" height="134" rx="17" fill="#19263d" stroke="#304762" stroke-width="1.2"/>
+<rect x="963" y="452" width="38" height="38" rx="10" fill="#223553" stroke="none" stroke-width="1"/>
+<g transform="translate(970 459)" fill="none" stroke="#72edc5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 4 14 4 14 0V6M5 12c0 4 14 4 14 0"/></g>
+<text x="1013" y="478" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#eff6ff" text-anchor="start" letter-spacing="0">SQLite and reports</text>
+<text x="965" y="512" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#aabbd2" text-anchor="start" letter-spacing="0">Discovery and manual tracking</text>
+<text x="965" y="536" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#aabbd2" text-anchor="start" letter-spacing="0">SQLite, latest.json, and latest.md</text>
+<text x="965" y="560" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#aabbd2" text-anchor="start" letter-spacing="0">Dashboard reads saved results</text>
+<rect x="420" y="657" width="286" height="153" rx="17" fill="#19263d" stroke="#304762" stroke-width="1.2"/>
+<rect x="436" y="673" width="38" height="38" rx="10" fill="#223553" stroke="none" stroke-width="1"/>
+<g transform="translate(443 680)" fill="none" stroke="#72edc5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6Zm8 0v5h4M9 12h6m-6 4h6"/></g>
+<text x="486" y="699" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#eff6ff" text-anchor="start" letter-spacing="0">Local résumé and drafts</text>
+<text x="438" y="733" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="15" font-weight="600" fill="#72edc5" text-anchor="start" letter-spacing="0">master_resume.docx</text>
+<text x="438" y="757" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#aabbd2" text-anchor="start" letter-spacing="0">Optional local Ollama drafting</text>
+<text x="438" y="781" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#aabbd2" text-anchor="start" letter-spacing="0">Résumé sharing is opt-in</text>
+<rect x="739" y="657" width="176" height="153" rx="17" fill="#19263d" stroke="#304762" stroke-width="1.2"/>
+<rect x="755" y="673" width="38" height="38" rx="10" fill="#223553" stroke="none" stroke-width="1"/>
+<g transform="translate(762 680)" fill="none" stroke="#65d8f4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 4 14 4 14 0V6M5 12c0 4 14 4 14 0"/></g>
+<text x="805" y="699" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#eff6ff" text-anchor="start" letter-spacing="0">Run state</text>
+<text x="757" y="733" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#aabbd2" text-anchor="start" letter-spacing="0">Scan reports</text>
+<text x="757" y="757" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#aabbd2" text-anchor="start" letter-spacing="0">Scan and alert</text>
+<text x="757" y="781" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#aabbd2" text-anchor="start" letter-spacing="0">state files</text>
+<rect x="947" y="657" width="406" height="153" rx="17" fill="#19263d" stroke="#304762" stroke-width="1.2"/>
+<rect x="963" y="673" width="38" height="38" rx="10" fill="#223553" stroke="none" stroke-width="1"/>
+<g transform="translate(970 680)" fill="none" stroke="#65d8f4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6m-4 3h2M5 16h14c-2-2-3-3-3-6a4 4 0 0 0-8 0c0 3-1 4-3 6Z"/></g>
+<text x="1013" y="699" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#eff6ff" text-anchor="start" letter-spacing="0">Desktop notifications</text>
+<text x="965" y="733" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#aabbd2" text-anchor="start" letter-spacing="0">Sent after a successful scheduled scan</text>
+<text x="965" y="757" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#aabbd2" text-anchor="start" letter-spacing="0">Alerts for new shortlisted jobs</text>
+<rect x="355.5" y="485" width="47" height="22" rx="6" fill="#101b30" stroke="none" stroke-width="1"/>
+<text x="379" y="500" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#b7a1ff" text-anchor="middle" letter-spacing="0">Feed</text>
+<rect x="642.0" y="599" width="104" height="22" rx="6" fill="#13223a" stroke="none" stroke-width="1"/>
+<text x="694" y="614" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#72edc5" text-anchor="middle" letter-spacing="0">Résumé terms</text>
+<rect x="793.0" y="597" width="54" height="22" rx="6" fill="#13223a" stroke="none" stroke-width="1"/>
+<text x="820" y="612" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#72edc5" text-anchor="middle" letter-spacing="0">Write</text>
+<rect x="420" y="841" width="933" height="49" rx="12" fill="#141e32" stroke="#2c4562" stroke-width="1"/>
+<text x="442" y="872" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="600" fill="#aabbd2" text-anchor="start" letter-spacing="0">Core use requires no JobFit account, paid AI API, or Muse subscription.</text>
+<path d="M62 962H103" fill="none" stroke="#65d8f4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="103,962 94,957 94,967" fill="#65d8f4"/>
+<text x="114" y="968" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#aabbd2" text-anchor="start" letter-spacing="0">Data or control flow</text>
+<path d="M332 962H373" fill="none" stroke="#b7a1ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<polygon points="373,962 364,957 364,967" fill="#b7a1ff"/>
+<text x="384" y="968" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#aabbd2" text-anchor="start" letter-spacing="0">Optional path</text>
+<text x="1378" y="968" font-family="Inter, Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="650" fill="#65d8f4" text-anchor="end" letter-spacing="0">JobFit v1</text>
+</svg>
