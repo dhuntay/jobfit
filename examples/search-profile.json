@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "target_titles": ["Staff Accountant", "Senior Accountant", "General Ledger Accountant"],
+  "keywords": ["GAAP", "general ledger", "month-end close", "reconciliations"],
+  "locations": ["Charlotte", "United States"],
+  "work_modes": ["remote", "hybrid"],
+  "seniority": [],
+  "exclude_keywords": []
+}

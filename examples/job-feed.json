@@ -1,0 +1,32 @@
+[
+  {
+    "source": "LinkedIn",
+    "job_title": "Staff Accountant",
+    "company": "Northwind Traders (fictional)",
+    "location": "United States (Remote)",
+    "job_url": "https://www.linkedin.com/jobs/view/999999999999990001/",
+    "employer_url": "https://example.com/careers/staff-accountant-001",
+    "job_description": "Fictional sample posting for testing JobFit import and scoring. Northwind Traders is hiring a Staff Accountant to own month-end close, general ledger reconciliations, and journal entries. Requirements: 3+ years of accounting experience, GAAP knowledge, Excel, and experience with NetSuite or a similar ERP. Fully remote within the United States. Salary range $70,000-$85,000. This is sample data, not a real job.",
+    "timestamp": "2026-12-11T12:00:00-05:00"
+  },
+  {
+    "source": "Dice",
+    "job_title": "Senior Accountant",
+    "company": "Contoso Finance Group (fictional)",
+    "location": "Charlotte, NC (Hybrid)",
+    "job_url": "https://www.dice.com/job-detail/00000000-0000-4000-8000-000000000101",
+    "employer_url": "",
+    "job_description": "Fictional sample posting for testing JobFit import and scoring. Contoso Finance Group seeks a Senior Accountant for financial reporting, reconciliations, and audit support. Requirements: 5+ years of experience, CPA preferred, strong Excel skills, month-end close ownership. Hybrid role based in Charlotte, NC, two days per week in office. Salary range $90,000-$110,000. This is sample data, not a real job.",
+    "timestamp": "2026-12-11T12:05:00-05:00"
+  },
+  {
+    "source": "Indeed",
+    "job_title": "General Ledger Accountant",
+    "company": "Fabrikam Health (fictional)",
+    "location": "United States (Remote)",
+    "job_url": "https://www.indeed.com/viewjob?jk=0000000000000102",
+    "employer_url": "https://example.com/careers/gl-accountant-003",
+    "job_description": "Fictional sample posting for testing JobFit import and scoring. Fabrikam Health is hiring a General Ledger Accountant to maintain the general ledger, prepare reconciliations, and support month-end close. Requirements: 2+ years of GL experience, GAAP, Excel; healthcare experience a plus. Fully remote within the United States. Salary range $65,000-$80,000. This is sample data, not a real job.",
+    "timestamp": "2026-12-11T12:10:00-05:00"
+  }
+]
