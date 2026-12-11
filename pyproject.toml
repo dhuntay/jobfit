@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "platform-job-fit"
+version = "1.1.0"
+description = "Evidence-based job description evaluator"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["openai-agents==0.25.0", "pydantic>=2.12.2,<3", "openai>=3,<4", "tzdata; platform_system == 'Windows'"]
+
+[project.optional-dependencies]
+test = ["httpx2>=2.12,<3", "python-docx==1.2.0", "tzdata"]
+
+[tool.setuptools.packages.find]
+include = ["jobfit*"]
