@@ -1,0 +1,245 @@
+{
+  "candidate": "Jordan Sample",
+  "target_roles": [
+    "OpenShift Platform Engineer",
+    "Site Reliability Engineer",
+    "OpenShift Administrator",
+    "AI Infrastructure/AIOps Engineer"
+  ],
+  "evidence": [
+    {
+      "id": "P01",
+      "category": "professional",
+      "source": "Fictional professional example",
+      "claim": "Worked as a Site Reliability Engineer operating OpenShift and Kubernetes clusters."
+    },
+    {
+      "id": "P04",
+      "category": "professional",
+      "source": "Fictional professional example",
+      "claim": "Used Prometheus and Alertmanager for production alert routing."
+    },
+    {
+      "id": "P07",
+      "category": "professional",
+      "source": "Fictional professional example",
+      "claim": "Wrote Python automation for platform operations."
+    },
+    {
+      "id": "P10",
+      "category": "professional",
+      "source": "Fictional professional example",
+      "claim": "Built Python deployment automation using Terraform."
+    },
+    {
+      "id": "P11",
+      "category": "professional",
+      "source": "Fictional professional example",
+      "claim": "Tracked service SLOs using Grafana."
+    },
+    {
+      "id": "P12",
+      "category": "professional",
+      "source": "Fictional professional example",
+      "claim": "Maintained GitOps repositories with Argo CD and Helm."
+    },
+    {
+      "id": "A01",
+      "category": "ai_projects",
+      "source": "Fictional ai_projects example",
+      "claim": "Built a read-only AIOps tool combining metrics and runbook retrieval."
+    },
+    {
+      "id": "L01",
+      "category": "home_lab",
+      "source": "Fictional home_lab example",
+      "claim": "Practiced node recovery on a fictional OpenShift lab."
+    },
+    {
+      "id": "C01",
+      "category": "credentials",
+      "source": "Fictional credentials example",
+      "claim": "CKA was earned in the past. Current validity is unverified."
+    },
+    {
+      "id": "Z01",
+      "category": "home_lab",
+      "source": "Fictional home_lab example",
+      "claim": "Catalogued synthetic book inventory for exercise 1."
+    },
+    {
+      "id": "Z02",
+      "category": "home_lab",
+      "source": "Fictional home_lab example",
+      "claim": "Catalogued synthetic book inventory for exercise 2."
+    },
+    {
+      "id": "Z03",
+      "category": "home_lab",
+      "source": "Fictional home_lab example",
+      "claim": "Catalogued synthetic book inventory for exercise 3."
+    },
+    {
+      "id": "Z04",
+      "category": "home_lab",
+      "source": "Fictional home_lab example",
+      "claim": "Catalogued synthetic book inventory for exercise 4."
+    },
+    {
+      "id": "Z05",
+      "category": "home_lab",
+      "source": "Fictional home_lab example",
+      "claim": "Catalogued synthetic book inventory for exercise 5."
+    },
+    {
+      "id": "Z06",
+      "category": "home_lab",
+      "source": "Fictional home_lab example",
+      "claim": "Catalogued synthetic book inventory for exercise 6."
+    },
+    {
+      "id": "Z07",
+      "category": "home_lab",
+      "source": "Fictional home_lab example",
+      "claim": "Catalogued synthetic book inventory for exercise 7."
+    },
+    {
+      "id": "Z08",
+      "category": "home_lab",
+      "source": "Fictional home_lab example",
+      "claim": "Catalogued synthetic book inventory for exercise 8."
+    },
+    {
+      "id": "Z09",
+      "category": "home_lab",
+      "source": "Fictional home_lab example",
+      "claim": "Catalogued synthetic book inventory for exercise 9."
+    },
+    {
+      "id": "Z10",
+      "category": "home_lab",
+      "source": "Fictional home_lab example",
+      "claim": "Catalogued synthetic book inventory for exercise 10."
+    },
+    {
+      "id": "Z11",
+      "category": "home_lab",
+      "source": "Fictional home_lab example",
+      "claim": "Catalogued synthetic book inventory for exercise 11."
+    },
+    {
+      "id": "Z12",
+      "category": "home_lab",
+      "source": "Fictional home_lab example",
+      "claim": "Catalogued synthetic book inventory for exercise 12."
+    },
+    {
+      "id": "Z13",
+      "category": "home_lab",
+      "source": "Fictional home_lab example",
+      "claim": "Catalogued synthetic book inventory for exercise 13."
+    },
+    {
+      "id": "Z14",
+      "category": "home_lab",
+      "source": "Fictional home_lab example",
+      "claim": "Catalogued synthetic book inventory for exercise 14."
+    },
+    {
+      "id": "Z15",
+      "category": "home_lab",
+      "source": "Fictional home_lab example",
+      "claim": "Catalogued synthetic book inventory for exercise 15."
+    },
+    {
+      "id": "Z16",
+      "category": "home_lab",
+      "source": "Fictional home_lab example",
+      "claim": "Catalogued synthetic book inventory for exercise 16."
+    },
+    {
+      "id": "Z17",
+      "category": "home_lab",
+      "source": "Fictional home_lab example",
+      "claim": "Catalogued synthetic book inventory for exercise 17."
+    },
+    {
+      "id": "Z18",
+      "category": "home_lab",
+      "source": "Fictional home_lab example",
+      "claim": "Catalogued synthetic book inventory for exercise 18."
+    },
+    {
+      "id": "Z19",
+      "category": "home_lab",
+      "source": "Fictional home_lab example",
+      "claim": "Catalogued synthetic book inventory for exercise 19."
+    },
+    {
+      "id": "Z20",
+      "category": "home_lab",
+      "source": "Fictional home_lab example",
+      "claim": "Catalogued synthetic book inventory for exercise 20."
+    },
+    {
+      "id": "Z21",
+      "category": "home_lab",
+      "source": "Fictional home_lab example",
+      "claim": "Catalogued synthetic book inventory for exercise 21."
+    },
+    {
+      "id": "Z22",
+      "category": "home_lab",
+      "source": "Fictional home_lab example",
+      "claim": "Catalogued synthetic book inventory for exercise 22."
+    },
+    {
+      "id": "Z23",
+      "category": "home_lab",
+      "source": "Fictional home_lab example",
+      "claim": "Catalogued synthetic book inventory for exercise 23."
+    },
+    {
+      "id": "Z24",
+      "category": "home_lab",
+      "source": "Fictional home_lab example",
+      "claim": "Catalogued synthetic book inventory for exercise 24."
+    },
+    {
+      "id": "Z25",
+      "category": "home_lab",
+      "source": "Fictional home_lab example",
+      "claim": "Catalogued synthetic book inventory for exercise 25."
+    },
+    {
+      "id": "Z26",
+      "category": "home_lab",
+      "source": "Fictional home_lab example",
+      "claim": "Catalogued synthetic book inventory for exercise 26."
+    },
+    {
+      "id": "Z27",
+      "category": "home_lab",
+      "source": "Fictional home_lab example",
+      "claim": "Catalogued synthetic book inventory for exercise 27."
+    },
+    {
+      "id": "Z28",
+      "category": "home_lab",
+      "source": "Fictional home_lab example",
+      "claim": "Catalogued synthetic book inventory for exercise 28."
+    },
+    {
+      "id": "Z29",
+      "category": "home_lab",
+      "source": "Fictional home_lab example",
+      "claim": "Catalogued synthetic book inventory for exercise 29."
+    },
+    {
+      "id": "Z30",
+      "category": "home_lab",
+      "source": "Fictional home_lab example",
+      "claim": "Catalogued synthetic book inventory for exercise 30."
+    }
+  ]
+}

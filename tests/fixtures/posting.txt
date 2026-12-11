@@ -1,0 +1,12 @@
+AI Infrastructure Engineer
+Employer: Fictional Example Systems
+
+Requirements:
+- Operate production Kubernetes or OpenShift clusters.
+- Write Python automation for platform operations.
+- Own production GPU scheduling on Kubernetes using the NVIDIA GPU Operator.
+- Hold an active Certified Kubernetes Administrator (CKA) credential.
+
+Preferred qualifications:
+- Build a read-only AIOps tool that combines metrics and runbook retrieval.
+- Use Prometheus and Alertmanager for production alert routing.

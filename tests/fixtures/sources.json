@@ -1,0 +1,29 @@
+{
+  "sources": [
+    {
+      "provider": "greenhouse",
+      "board": "sample-greenhouse",
+      "company": "Fictional Example"
+    },
+    {
+      "provider": "lever",
+      "board": "sample-lever",
+      "company": "Fictional Example"
+    },
+    {
+      "provider": "ashby",
+      "board": "sample-ashby",
+      "company": "Fictional Example"
+    },
+    {
+      "provider": "weworkremotely",
+      "board": "sample-category",
+      "company": "Fictional Example"
+    },
+    {
+      "provider": "remoteok",
+      "board": "sample-tag",
+      "company": "Fictional Example"
+    }
+  ]
+}
