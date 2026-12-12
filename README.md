@@ -34,3 +34,8 @@ The lock file targets Python 3.13 on Windows and Linux. Regenerate it with `uv p
 ## License
 
 [MIT](LICENSE).
+
+## Download
+
+Get the [latest release](https://github.com/dhuntay/jobfit/releases/latest): download the source zip, extract it, and follow the Windows setup guide linked above.
+
