@@ -10,6 +10,10 @@ This is a source ZIP, not a Windows installer — there is no setup program to r
 
 ## Try JobFit on Windows
 
+![JobFit dashboard with fictional sample data](docs/screenshots/jobfit-demo.png)
+
+*JobFit dashboard with fictional sample data.*
+
 Start with [Windows setup](docs/windows-setup.md#1-get-python-on-a-new-windows-pc). It covers installing Python 3.13 with Tcl/Tk, opening PowerShell in the extracted JobFit folder, and creating the local environment. Once those steps finish, open the dashboard:
 
 ```powershell
