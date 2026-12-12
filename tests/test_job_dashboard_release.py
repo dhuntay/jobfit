@@ -1,4 +1,4 @@
-from contextlib import redirect_stderr
+from contextlib import closing, redirect_stderr
 from datetime import datetime, timedelta, timezone
 import hashlib
 from io import StringIO
@@ -23,9 +23,9 @@ from jobfit.job_dashboard_scan import scan_status
 
 class UnifiedDashboardTests(unittest.TestCase):
     def setUp(self):
-        temporary = TemporaryDirectory()
+        temporary = TemporaryDirectory(ignore_cleanup_errors=True)  # SQLite may briefly hold the DB open on Windows.
         self.addCleanup(temporary.cleanup)
-        self.root = Path(temporary.name)
+        self.root = Path(temporary.name).resolve()  # Resolve 8.3 short temp paths (RUNNER~1) on Windows CI.
         self.discovery = DiscoveryStore(self.root / "discovery.sqlite3")
         self.ledger_path = self.root / "applications" / "phase4.sqlite3"
         self.writer = ApplicationLedger(self.ledger_path)
@@ -160,7 +160,7 @@ class UnifiedDashboardTests(unittest.TestCase):
         if os.name == "nt":
             with patch("jobfit.job_dashboard_data.os.startfile") as opened:
                 dashboard.open_resume(jobs[first])
-                opened.assert_called_once_with(str(linked_file))
+                opened.assert_called_once_with(str(linked_file.resolve()))
         else:
             with patch("jobfit.job_dashboard_data.webbrowser.open", return_value=True) as opened:
                 dashboard.open_resume(jobs[first])
@@ -210,7 +210,7 @@ class UnifiedDashboardTests(unittest.TestCase):
 
     def test_unrelated_database_at_tracking_path_remains_untouched(self):
         path = self.dashboard.tracking.path
-        with sqlite3.connect(path) as db:
+        with closing(sqlite3.connect(path)) as db, db:  # closing() actually closes; sqlite3's own context manager only commits.
             db.execute("CREATE TABLE unrelated(x)")
         checksum = path.read_bytes()
         key, _ = self.add_job(1)

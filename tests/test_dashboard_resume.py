@@ -14,7 +14,7 @@ class DashboardResumeTests(unittest.TestCase):
     def setUp(self):
         temp = TemporaryDirectory()
         self.addCleanup(temp.cleanup)
-        self.folder = Path(temp.name)
+        self.folder = Path(temp.name).resolve()  # Resolve 8.3 short temp paths (RUNNER~1) on Windows CI.
         self.master = self.folder / MASTER_NAME
 
     def write_master(self, bullets):
@@ -51,7 +51,7 @@ class DashboardResumeTests(unittest.TestCase):
         job = Opportunity("linkedin:1234", "Example", "Platform Engineer", "Remote",
                           description="Maintain Kubernetes and OpenShift workloads.")
         result = prepare_resume(job, self.folder)
-        self.assertEqual(result.resume, self.master)
+        self.assertEqual(result.resume.resolve(), self.master.resolve())
         self.assertEqual(list(self.folder.iterdir()), [self.master])
 
         self.write_master(["Wrote runbooks.", "Scheduled changes.", "Operated Kubernetes and OpenShift."])
@@ -109,5 +109,5 @@ class DashboardResumeTests(unittest.TestCase):
                    return_value={"message": {"content": json.dumps(reply)}}) as request:
             result = prepare_resume(job, self.folder, use_ai=True)
         self.assertEqual(request.call_count, 1)
-        self.assertEqual(result.resume, self.master)
+        self.assertEqual(result.resume.resolve(), self.master.resolve())
         self.assertEqual(list(self.folder.iterdir()), [self.master])

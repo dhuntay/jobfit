@@ -3,9 +3,9 @@ requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "platform-job-fit"
+name = "jobfit"
 version = "1.1.0"
-description = "Evidence-based job description evaluator"
+description = "Local Windows job discovery and application tracker"
 requires-python = ">=3.11"
 license = "MIT"
 license-files = ["LICENSE"]

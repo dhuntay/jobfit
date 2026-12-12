@@ -1,4 +1,4 @@
-from contextlib import redirect_stdout
+from contextlib import closing, redirect_stdout
 from io import StringIO
 import json
 from pathlib import Path
@@ -16,9 +16,9 @@ from jobfit.search_profile import SearchProfile, import_resume, load_search_prof
 
 class SearchProfileTests(unittest.TestCase):
     def setUp(self):
-        directory = TemporaryDirectory()
+        directory = TemporaryDirectory(ignore_cleanup_errors=True)  # SQLite may briefly hold the DB open on Windows.
         self.addCleanup(directory.cleanup)
-        self.root = Path(directory.name)
+        self.root = Path(directory.name).resolve()  # Resolve 8.3 short temp paths (RUNNER~1) on Windows CI.
         self.db = self.root / "data/discovery.sqlite3"
         self.settings = profile_path(self.db)
         self.profile = SearchProfile.parse({
@@ -80,12 +80,12 @@ class SearchProfileTests(unittest.TestCase):
             self.assertEqual(report["job_feed"]["added"], 1)
             self.assertEqual(report["job_feed"]["filtered"], 1)
             tracker = self.db.parent / "applications/manual-job-tracking.sqlite3"
-            with sqlite3.connect(tracker) as conn:
+            with closing(sqlite3.connect(tracker)) as conn, conn:  # closing() actually closes; sqlite3's own context manager only commits.
                 self.assertEqual(conn.execute("SELECT feed_score FROM manual_feed_assessments").fetchone()[0], 70)
                 conn.execute("UPDATE manual_jobs SET status = 'Applied'")
             save_search_profile(self.settings, SearchProfile(target_titles=("Staff Accountant",)))
             self.assertEqual(run(args), 0)
             self.assertEqual(json.loads((reports / "latest.json").read_text(encoding="utf-8"))["job_feed"]["existing"], 1)
-            with sqlite3.connect(tracker) as conn:
+            with closing(sqlite3.connect(tracker)) as conn, conn:  # closing() actually closes; sqlite3's own context manager only commits.
                 self.assertEqual(conn.execute("SELECT feed_score FROM manual_feed_assessments").fetchone()[0], 65)
                 self.assertEqual(conn.execute("SELECT status FROM manual_jobs").fetchone()[0], "Applied")

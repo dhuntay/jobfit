@@ -20,7 +20,7 @@ A producer can read `data/imports/search-profile.json` and publish completed lis
 
 ## Release scope
 
-JobFit v1 supports discovery, local scoring, opening job links, and manual tracking. Complete employer forms and submit applications yourself. Legacy experiments are retained for regression coverage and are outside the supported v1 workflow. Never commit real resumes, profiles, feeds, database files, or credentials.
+JobFit v1 supports discovery, local scoring, opening job links, and manual tracking. Complete employer forms and submit applications yourself. Legacy experiments are retained for regression coverage and are outside the supported v1 workflow. Never commit real resumes, profiles, feeds, database files, or credentials. See [Architecture](docs/architecture.md) for how the pieces fit together.
 
 ## Run the offline tests
 
