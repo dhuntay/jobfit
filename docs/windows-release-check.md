@@ -14,6 +14,8 @@ Use a PowerShell window opened from the JobFit folder for commands that start wi
 
 ## Try the sample feed offline
 
+> **Warning — fresh folder only:** Run the demo copy commands below only in a fresh extracted folder. Never run them in an existing JobFit folder: they can overwrite your live profile and feed.
+
 Copy only one command at a time. Paste it into PowerShell and press **Enter**. If a command shows an error, stop and save its output before trying the next step.
 
 1. Check that this folder has the example feed, search profile, and local Python environment.

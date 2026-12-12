@@ -2,6 +2,12 @@
 
 JobFit is a free local Windows job discovery and application tracker. Import a job feed or scan configured employer boards, score postings using your search profile, and track applications you submit yourself. The core workflow needs no JobFit account, paid AI API, or Muse subscription.
 
+## Download
+
+Go to the [latest release](https://github.com/dhuntay/jobfit/releases/latest), open **Assets**, and download **Source code (zip)**. Extract the zip into a new folder, then follow the [Windows setup guide](docs/windows-setup.md).
+
+This is a source ZIP, not a Windows installer — there is no setup program to run; you run JobFit from the extracted folder with Python.
+
 ## Try JobFit on Windows
 
 Start with [Windows setup](docs/windows-setup.md#1-get-python-on-a-new-windows-pc). It covers installing Python 3.13 with Tcl/Tk, opening PowerShell in the extracted JobFit folder, and creating the local environment. Once those steps finish, open the dashboard:
@@ -35,7 +41,5 @@ The lock file targets Python 3.13 on Windows and Linux. Regenerate it with `uv p
 
 [MIT](LICENSE).
 
-## Download
 
-Get the [latest release](https://github.com/dhuntay/jobfit/releases/latest): download the source zip, extract it, and follow the Windows setup guide linked above.
 
