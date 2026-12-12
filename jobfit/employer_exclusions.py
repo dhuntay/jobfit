@@ -1,10 +1,14 @@
-"""Permanent employer exclusions shared by discovery and application processing."""
+"""Employer exclusions shared by discovery and application processing.
+
+No employers are excluded by default. Exclusions come only from the
+user's local settings (policy blocked_employers / profile terms).
+"""
 import re
 import unicodedata
 
 
-# Exact normalized employer names. Only ordinary legal suffixes are ignored.
-PERMANENT_EMPLOYER_EXCLUSIONS = ("TEKsystems", "NTT DATA", "Infosys")
+# No built-in exclusions: new installs exclude nobody.
+PERMANENT_EMPLOYER_EXCLUSIONS = ()
 _LEGAL_SUFFIX = re.compile(r"(?:\s+|,\s*)(?:incorporated|inc|corporation|corp|limited|ltd|llc|llp)\.?$")
 
 

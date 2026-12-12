@@ -14,13 +14,18 @@ PROFILE = Path(__file__).resolve().parents[1] / "tests/fixtures/candidate.json"
 
 
 class EmployerExclusionsTests(unittest.TestCase):
-    def test_variants_and_unrelated_names(self):
-        for name in ("TEKSystems", "TEK Systems, Inc.", "ntt-data", "NTT DATA Corporation", "Infosys Ltd."):
-            self.assertTrue(employer_excluded(name), name)
-        for name in ("NTT DataWorks", "Infosys Research Partners", "Other TEKsystems"):
+    def test_no_builtin_exclusions_by_default(self):
+        for name in ("TEKSystems", "NTT DATA", "Infosys", "Any Employer"):
             self.assertFalse(employer_excluded(name), name)
 
-    def test_previously_shortlisted_rows_are_not_recommended_or_queued(self):
+    def test_local_exclusion_variants_and_unrelated_names(self):
+        blocked = ("TEKsystems", "NTT DATA", "Infosys")
+        for name in ("TEKSystems", "TEK Systems, Inc.", "ntt-data", "NTT DATA Corporation", "Infosys Ltd."):
+            self.assertTrue(employer_excluded(name, blocked), name)
+        for name in ("NTT DataWorks", "Infosys Research Partners", "Other TEKsystems"):
+            self.assertFalse(employer_excluded(name, blocked), name)
+
+    def test_previously_shortlisted_rows_are_recommended_by_default(self):
         with TemporaryDirectory() as folder:
             path = Path(folder) / "discoveries.sqlite3"
             store = DiscoveryStore(path)
@@ -29,25 +34,27 @@ class EmployerExclusionsTests(unittest.TestCase):
                           company=employer, title="Senior Site Reliability Engineer", location="Remote, US",
                           workplace="remote", url=f"https://job-boards.greenhouse.io/example/jobs/{i+1}",
                           description="Kubernetes and Prometheus", published="2026-11-22")
-                self.assertEqual(assess(job).status, "skip" if i < 3 else "shortlist")
+                self.assertEqual(assess(job).status, "shortlist")
                 store.save(job, Decision("shortlist", 100-i, "Legacy shortlist"))
-            self.assertEqual([row["company"] for row in store.list(limit=1)], ["Other"])
-            self.assertEqual([row["company"] for row in load_saved_shortlist(path, 1)], ["Other"])
-            self.assertEqual([row["company"] for row in rank_saved_jobs(path, PROFILE)], ["Other"])
-            self.assertEqual([job["company"] for job, _, _ in read_shortlist(path, PROFILE)], ["Other"])
+            self.assertEqual([row["company"] for row in store.list(limit=1)], ["Infosys Limited"])
+            self.assertEqual(len(load_saved_shortlist(path, 10)), 4)
+            self.assertEqual(len(rank_saved_jobs(path, PROFILE)), 4)
+            self.assertEqual(len(read_shortlist(path, PROFILE)), 4)
 
-    def test_archived_notification_ignores_old_excluded_shortlist(self):
+    def test_archived_notification_includes_all_by_default(self):
         with TemporaryDirectory() as folder:
             path = Path(folder)
             (path / "jobfit-1.json").write_text(json.dumps({"schema": 1, "new_jobs": [
                 {"status": "shortlist", "company": "Infosys, Ltd.", "url": "https://example.org/a"},
                 {"status": "shortlist", "company": "Unrelated", "url": "https://example.org/b"},
             ]}), encoding="utf-8")
-            self.assertEqual([row["company"] for row in collect_archived_new_jobs(path)], ["Unrelated"])
+            self.assertEqual([row["company"] for row in collect_archived_new_jobs(path)], ["Infosys, Ltd.", "Unrelated"])
 
-    def test_legacy_application_is_hidden_but_retained_and_cannot_advance(self):
+    def test_locally_blocked_application_is_hidden_but_retained_and_cannot_advance(self):
         with TemporaryDirectory() as folder:
             ledger = ApplicationLedger(Path(folder) / "queue.sqlite3")
+            from jobfit.application_agent import DEFAULT_POLICY
+            ledger.configure("policy", {**DEFAULT_POLICY, "blocked_employers": ["NTT DATA"]})
             with ledger.transaction() as db:
                 db.execute("""INSERT INTO application_records
                     (posting_key,discovery_id,employer,title,location,url,state,snapshot,updated_at)

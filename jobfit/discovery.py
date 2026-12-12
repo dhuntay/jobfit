@@ -315,7 +315,7 @@ FOREIGN_ONLY = ("canada", "europe", "emea", "united kingdom", "germany", "india"
 
 def assess(job: Job) -> Decision:
     if employer_excluded(job.company):
-        return Decision("skip", 0, "Employer excluded by permanent policy")
+        return Decision("skip", 0, "Employer excluded by local policy")
     title = job.title.lower()
     desc = job.description.lower()
     location = " ".join((job.location, job.workplace)).lower()

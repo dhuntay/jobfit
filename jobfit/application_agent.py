@@ -402,7 +402,7 @@ class ApplicationLedger:
         return row
 
     def prepare(self, ident, job, qualification, form, resume, contact, *, evidence=None, selector=None):
-        require_allowed_employer(job["company"])
+        require_allowed_employer(job["company"], self.setting("policy")["blocked_employers"])
         key = posting_key(job["url"])
         self._require_no_external(key)
         validate_form(form, key)
@@ -602,11 +602,12 @@ class ApplicationLedger:
 
     def dashboard_rows(self):
         with self.transaction() as db:
+            blocked = self._setting(db, "policy")["blocked_employers"]
             return [dict(row) for row in db.execute("""
                 SELECT id, posting_key, employer, title, location, state, blocked, updated_at,
                        snapshot, receipt, envelope IS NOT NULL AS has_preview
                 FROM application_records ORDER BY updated_at DESC, id DESC
-            """) if not employer_excluded(row["employer"]) or row["state"] in {"submitted", "withdrawn", "rejected", "failed"}]
+            """) if not employer_excluded(row["employer"], blocked) or row["state"] in {"submitted", "withdrawn", "rejected", "failed"}]
 
     def acknowledge_pilot(self, ident, version):
         with self.transaction() as db:
@@ -634,7 +635,8 @@ class ApplicationLedger:
                 rows = db.execute("""SELECT id, employer, title, location, state, decision, reasons, receipt
                     FROM application_records WHERE (? IS NULL OR state=?) ORDER BY id DESC""",
                     (state, state)).fetchall()
-                return [dict(row) for row in rows if not employer_excluded(row["employer"])
+                blocked = self._setting(db, "policy")["blocked_employers"]
+                return [dict(row) for row in rows if not employer_excluded(row["employer"], blocked)
                         or row["state"] in {"submitted", "withdrawn", "rejected", "failed"}]
             result = dict(self._row(db, ident))
             external = self.external_status(result["posting_key"])

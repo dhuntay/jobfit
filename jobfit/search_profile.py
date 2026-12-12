@@ -66,7 +66,7 @@ class SearchProfile:
 
     def assess(self, job, private_resume=""):
         if employer_excluded(job.company):
-            return Decision("skip", 0, "Employer excluded by permanent policy")
+            return Decision("skip", 0, "Employer excluded by local policy")
         content = f"{job.title}\n{job.description}"
         if any(contains_term(content, term) for term in self.exclude_keywords):
             return Decision("skip", 0, "Posting matches an excluded term")

@@ -72,7 +72,7 @@ class ExpandedSourcesTests(unittest.TestCase):
             {"legal": "attribute Remote OK"}, posting, {**posting, "url": "https://invalid.example/job"}
         ])
         self.assertEqual(len(jobs), 1)
-        self.assertEqual(assess(jobs[0]).status, "skip")
+        self.assertNotEqual(assess(jobs[0]).status, "skip")  # no built-in employer exclusions
 
     def test_registry_does_not_contain_passwords_or_submission_urls(self):
         raw = json.loads(SOURCES.read_text(encoding="utf-8"))
